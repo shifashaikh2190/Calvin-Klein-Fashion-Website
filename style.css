@@ -1,0 +1,543 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+    background-color: white;
+}
+header h1 {
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+main section{
+    padding: 80px 20px ;
+}
+main h2{
+    font-size: 40px;
+    margin-bottom:20px ;
+}
+button{
+    padding:10px 30px  ;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor:pointer ;
+    margin-top:10px ;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    font-weight: 500;
+    transition:0.3s ;
+    letter-spacing: 1px;
+}
+nav a:hover{
+    color:gray;
+    text-decoration: underline;
+}
+header h1{
+    white-space: nowrap;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 60px;
+    background-color: #eeeeee;
+    background-image: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.25)
+        ),
+        url("ck-hero.jpg");
+    background-size: cover;
+    background-position: center 25%;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    color: white;
+}
+
+.hero-content h2 {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.hero-content button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.hero-content button:hover {
+    background-color: #444;
+}
+
+
+.hero-content{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap:20px;
+    width: 45%;
+    padding: 30px;
+}
+.hero h2{
+    font-size: 55px;
+    margin: 0;
+    color:white;
+}
+.hero p{
+    font-size: 18px;
+    margin: 0;
+    color: white;
+}
+.hero button{
+    padding: 14px 30px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.collection{
+    padding: 60px 30px ;
+    text-align: center;
+}
+.product-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:25px;
+    margin-top: 40px;
+}
+product img{
+    width: 90%;
+    height: 150px;
+    object-fit: cover;
+}
+.product h3{
+    margin-top: 15px;
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+.featured{
+    grid-column: span 3;
+}
+.featured img {
+    height: 500px;
+    object-position: center;
+}
+@media(max-width:600px){
+    .product-container{
+        grid-template-columns: 1fr;
+    }
+    .featured{
+        grid-column: span 1;
+    width: 70px;
+    margin: auto;}
+}
+
+.jk-hero {
+  width: 100%;
+  aspect-ratio: 16 / 9; /* Photo ka exact shape maintain karega, bilkul nahi kategi */
+  min-height: 450px;
+  background-image: linear-gradient(
+      rgba(0, 0, 0, 0.3),
+      rgba(0, 0, 0, 0.3)
+    ),
+    url("jk3.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 60px;
+  box-sizing: border-box;
+}
+
+.jk-content {
+  color: white;
+}
+
+.jk-content h2 {
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+.jk-content p {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.jk-content button {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 13px 25px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.jk-content button:hover {
+  background-color: #555;
+}
+.collection {
+    padding: 60px 5%;
+    text-align: center;
+    background: #111;
+    color: white;
+    box-sizing: border-box;
+}
+
+.collection h2 {
+    font-size: 28px;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+}
+
+.collection .product-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.collection .product {
+    min-width: 0;
+    background: #1c1c1c;
+    padding-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.collection .product img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+}
+
+.collection .product h3 {
+    margin-top: 20px;
+    margin-bottom: 5px;
+    font-size: 18px;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.collection .product p {
+    color: #bbb;
+    font-size: 14px;
+    margin-bottom: 20px;
+    padding: 0 15px;
+}
+
+.collection .product .shop-btn {
+    display: block;
+    width: calc(100% - 30px);
+    margin: 0 auto;
+    padding: 14px 0;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border: 1px solid white;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: all 0.2s ease;
+}
+
+.collection .product .shop-btn:hover {
+    background: transparent;
+    color: white;
+}
+
+
+@media (max-width: 900px) {
+    .collection .product-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .collection .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    .collection .product img {
+        height: 400px;
+    }
+}
+
+@media (max-width: 900px) {
+  .collection .product-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .jk-hero {
+    height: 420px; /* Mobile par image zyada na kate isliye 350px se 420px kiya */
+    padding: 25px;
+    background-position: top center;
+  }
+
+  .jk-content h2 {
+    font-size: 35px;
+  }
+
+  .collection {
+    padding: 40px 20px;
+  }
+
+  .collection .product-container {
+    grid-template-columns: 1fr;
+  }
+
+  .collection .product img {
+    height: 350px; 
+  }
+}
+
+.women-hero {
+  min-height: 550px;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.45),
+      rgba(0, 0, 0, 0.65)
+    ),
+    url("image/women-hero.jpg");
+  background-size: cover;
+  background-position: top center; 
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 50px;
+  box-sizing: border-box;
+  color: white;
+}
+
+.women-text {
+  max-width: 550px;
+}
+
+.women-text h2 {
+  font-size: 55px;
+  letter-spacing: 3px;
+}
+
+.women-text p {
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.shop-btn {
+  display: inline-block;
+  padding: 13px 25px;
+  margin-top: 15px;
+  background: white;
+  color: black;
+  text-decoration: none;
+  border: 1px solid white;
+  font-size: 13px;
+  letter-spacing: 1px;
+  transition: all 0.2s ease;
+}
+
+.shop-btn:hover {
+  background: transparent;
+  color: white;
+}
+
+.women-collection {
+  padding: 60px 5%;
+  text-align: center;
+  background: #111;
+  color: white;
+  box-sizing: border-box;
+}
+
+.women-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.women-card {
+  min-width: 0;
+  background: #1c1c1c;
+  padding-bottom: 25px;
+  display: flex;
+  flex-direction: column; 
+  justify-content: space-between;
+}
+
+.women-card img {
+  width: 100%;
+  height: 480px; 
+  object-fit: cover;
+  object-position: top center; 
+  display: block;
+}
+
+.women-card h3 {
+  margin-top: 20px;
+  letter-spacing: 2px;
+}
+
+.women-card p {
+  color: #bbb;
+  font-size: 14px;
+  padding: 0 15px;
+}
+
+@media (max-width: 700px) {
+  .women-container {
+    grid-template-columns: 1fr;
+  }
+
+  .women-hero {
+    min-height: 400px;
+    padding: 25px;
+  }
+
+  .women-text h2 {
+    font-size: 35px;
+  }
+
+  .women-card img {
+    height: 400px;
+  }
+}
+
+
+@media (max-width: 700px) {
+    .campaign-content {
+        flex-direction: column;
+    }
+
+    .campaign-content img {
+        width: 100%;
+        height: 300px;
+    }
+}
+
+.campaign-hero {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.campaign-hero h2 {
+  font-size: 45px;
+  letter-spacing: 3px;
+}
+.campaign-content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 60px 8%;
+  background: #1a1a1a;
+  color: white;
+}
+
+.campaign-content img {
+  width: 50%;
+  height: 550px; 
+  object-fit: cover;
+  object-position: top center; 
+  display: block;
+}
+
+.campaign-content div {
+  flex: 1;
+}
+
+@media (max-width: 700px) {
+  .campaign-content {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .campaign-content img {
+    width: 100%;
+    height: 420px; 
+  }
+}
+.contact-section {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.contact-section form {
+    max-width: 500px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-section input,
+.contact-section textarea {
+    padding: 15px;
+    background: #222;
+    color: white;
+    border: 1px solid #555;
+    font-family: Arial, sans-serif;
+}
+
+.contact-section textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+.contact-section button {
+    padding: 15px;
+    background: white;
+    color: black;
+    border: none;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+
+.contact-section button:hover {
+    background: #ccc;
+}
+nav a.active {
+    border-bottom: 2px solid white;
+    padding-bottom: 5px;
+}
